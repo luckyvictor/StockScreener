@@ -1,0 +1,2283 @@
+{
+  "meta": {
+    "built_at": "2026-12-17T20:53:28.301480+00:00",
+    "min_cap_b": 50.0,
+    "exchanges": [
+      "NASDAQ",
+      "NYSE",
+      "NYSE American"
+    ],
+    "count": 324,
+    "via_screener": true
+  },
+  "rows": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 5768717795328,
+      "market_cap_b": 5768.72
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 4858257080320,
+      "market_cap_b": 4858.26
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 4237305577472,
+      "market_cap_b": 4237.31
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 4205018349568,
+      "market_cap_b": 4205.02
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 3899747991552,
+      "market_cap_b": 3899.75
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 2711679139840,
+      "market_cap_b": 2711.68
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufactur",
+      "exchange": "NYSE",
+      "market_cap": 2519588929536,
+      "market_cap_b": 2519.59
+    },
+    {
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "exchange": "NASDAQ",
+      "market_cap": 2253971521536,
+      "market_cap_b": 2253.97
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 1889994932224,
+      "market_cap_b": 1889.99
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 1730488696832,
+      "market_cap_b": 1730.49
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 1495812145152,
+      "market_cap_b": 1495.81
+    },
+    {
+      "symbol": "SKHY",
+      "name": "SK hynix Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 1386739400704,
+      "market_cap_b": 1386.74
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 1201629036544,
+      "market_cap_b": 1201.63
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway Inc. New",
+      "exchange": "NYSE",
+      "market_cap": 1079474323456,
+      "market_cap_b": 1079.47
+    },
+    {
+      "symbol": "BRK-A",
+      "name": "Berkshire Hathaway Inc.",
+      "exchange": "NYSE",
+      "market_cap": 1079454466048,
+      "market_cap_b": 1079.45
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 1031316111360,
+      "market_cap_b": 1031.32
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "exchange": "NYSE",
+      "market_cap": 1018928103424,
+      "market_cap_b": 1018.93
+    },
+    {
+      "symbol": "JPM",
+      "name": "JP Morgan Chase & Co.",
+      "exchange": "NYSE",
+      "market_cap": 883527974912,
+      "market_cap_b": 883.53
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 833598717952,
+      "market_cap_b": 833.6
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding N.V. - New York Re",
+      "exchange": "NASDAQ",
+      "market_cap": 714372218880,
+      "market_cap_b": 714.37
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "exchange": "NYSE",
+      "market_cap": 694077030400,
+      "market_cap_b": 694.08
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "exchange": "NYSE",
+      "market_cap": 674353577984,
+      "market_cap_b": 674.35
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 614192578560,
+      "market_cap_b": 614.19
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "exchange": "NYSE",
+      "market_cap": 609535590400,
+      "market_cap_b": 609.54
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated",
+      "exchange": "NYSE",
+      "market_cap": 494586462208,
+      "market_cap_b": 494.59
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie Inc.",
+      "exchange": "NYSE",
+      "market_cap": 469629108224,
+      "market_cap_b": 469.63
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 455139262464,
+      "market_cap_b": 455.14
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 444802662400,
+      "market_cap_b": 444.8
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 432742531072,
+      "market_cap_b": 432.74
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "exchange": "NYSE",
+      "market_cap": 431928246272,
+      "market_cap_b": 431.93
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 430352039936,
+      "market_cap_b": 430.35
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 409365020672,
+      "market_cap_b": 409.37
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation",
+      "exchange": "NYSE",
+      "market_cap": 405012250624,
+      "market_cap_b": 405.01
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 389868650496,
+      "market_cap_b": 389.87
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "market_cap": 377608404992,
+      "market_cap_b": 377.61
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola Company (The)",
+      "exchange": "NYSE",
+      "market_cap": 372213514240,
+      "market_cap_b": 372.21
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies Inc.",
+      "exchange": "NYSE",
+      "market_cap": 351152996352,
+      "market_cap_b": 351.15
+    },
+    {
+      "symbol": "MRK",
+      "name": "Merck & Company, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 344269094912,
+      "market_cap_b": 344.27
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "exchange": "NYSE",
+      "market_cap": 339811434496,
+      "market_cap_b": 339.81
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble Company (The)",
+      "exchange": "NYSE",
+      "market_cap": 339227770880,
+      "market_cap_b": 339.23
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 332729679872,
+      "market_cap_b": 332.73
+    },
+    {
+      "symbol": "HSBC",
+      "name": "HSBC Holdings, plc.",
+      "exchange": "NYSE",
+      "market_cap": 330773004288,
+      "market_cap_b": 330.77
+    },
+    {
+      "symbol": "QH",
+      "name": "Quhuo Limited",
+      "exchange": "NASDAQ",
+      "market_cap": 329226813440,
+      "market_cap_b": 329.23
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings plc",
+      "exchange": "NASDAQ",
+      "market_cap": 323496771584,
+      "market_cap_b": 323.5
+    },
+    {
+      "symbol": "GE",
+      "name": "GE Aerospace",
+      "exchange": "NYSE",
+      "market_cap": 317846880256,
+      "market_cap_b": 317.85
+    },
+    {
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "exchange": "NYSE",
+      "market_cap": 298706010112,
+      "market_cap_b": 298.71
+    },
+    {
+      "symbol": "PM",
+      "name": "Philip Morris International Inc",
+      "exchange": "NYSE",
+      "market_cap": 295403978752,
+      "market_cap_b": 295.4
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 281065914368,
+      "market_cap_b": 281.07
+    },
+    {
+      "symbol": "HD",
+      "name": "Home Depot, Inc. (The)",
+      "exchange": "NYSE",
+      "market_cap": 280500436992,
+      "market_cap_b": 280.5
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 279196336128,
+      "market_cap_b": 279.2
+    },
+    {
+      "symbol": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "exchange": "NYSE",
+      "market_cap": 275642155008,
+      "market_cap_b": 275.64
+    },
+    {
+      "symbol": "SHEL",
+      "name": "Shell PLC",
+      "exchange": "NYSE",
+      "market_cap": 274975096832,
+      "market_cap_b": 274.98
+    },
+    {
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 269940588544,
+      "market_cap_b": 269.94
+    },
+    {
+      "symbol": "RY",
+      "name": "Royal Bank Of Canada",
+      "exchange": "NYSE",
+      "market_cap": 269506953216,
+      "market_cap_b": 269.51
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "exchange": "NASDAQ",
+      "market_cap": 269316734976,
+      "market_cap_b": 269.32
+    },
+    {
+      "symbol": "NVS",
+      "name": "Novartis AG",
+      "exchange": "NYSE",
+      "market_cap": 267867734016,
+      "market_cap_b": 267.87
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova Inc.",
+      "exchange": "NYSE",
+      "market_cap": 263670251520,
+      "market_cap_b": 263.67
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 260947378176,
+      "market_cap_b": 260.95
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs Group, Inc. (The)",
+      "exchange": "NYSE",
+      "market_cap": 260150001664,
+      "market_cap_b": 260.15
+    },
+    {
+      "symbol": "MUFG",
+      "name": "Mitsubishi UFJ Financial Group,",
+      "exchange": "NYSE",
+      "market_cap": 258544910336,
+      "market_cap_b": 258.54
+    },
+    {
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific Inc",
+      "exchange": "NYSE",
+      "market_cap": 250230177792,
+      "market_cap_b": 250.23
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 249521422336,
+      "market_cap_b": 249.52
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX Corporation",
+      "exchange": "NYSE",
+      "market_cap": 248432246784,
+      "market_cap_b": 248.43
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company",
+      "exchange": "NYSE",
+      "market_cap": 246274506752,
+      "market_cap_b": 246.27
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 243773636608,
+      "market_cap_b": 243.77
+    },
+    {
+      "symbol": "AZN",
+      "name": "AstraZeneca PLC",
+      "exchange": "NYSE",
+      "market_cap": 242763268096,
+      "market_cap_b": 242.76
+    },
+    {
+      "symbol": "SAP",
+      "name": "SAP  SE",
+      "exchange": "NYSE",
+      "market_cap": 239774400512,
+      "market_cap_b": 239.77
+    },
+    {
+      "symbol": "LIN",
+      "name": "Linde plc",
+      "exchange": "NASDAQ",
+      "market_cap": 222367612928,
+      "market_cap_b": 222.37
+    },
+    {
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "exchange": "NYSE",
+      "market_cap": 220676440064,
+      "market_cap_b": 220.68
+    },
+    {
+      "symbol": "TM",
+      "name": "Toyota Motor Corporation",
+      "exchange": "NYSE",
+      "market_cap": 218031849472,
+      "market_cap_b": 218.03
+    },
+    {
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 217863897088,
+      "market_cap_b": 217.86
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 215634509824,
+      "market_cap_b": 215.63
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol Corporation",
+      "exchange": "NYSE",
+      "market_cap": 215204921344,
+      "market_cap_b": 215.2
+    },
+    {
+      "symbol": "IBM",
+      "name": "International Business Machines",
+      "exchange": "NYSE",
+      "market_cap": 208758145024,
+      "market_cap_b": 208.76
+    },
+    {
+      "symbol": "SHOP",
+      "name": "Shopify Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 206004568064,
+      "market_cap_b": 206.0
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express Company",
+      "exchange": "NYSE",
+      "market_cap": 205307691008,
+      "market_cap_b": 205.31
+    },
+    {
+      "symbol": "ADI",
+      "name": "Analog Devices, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 203081400320,
+      "market_cap_b": 203.08
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings PLC",
+      "exchange": "NASDAQ",
+      "market_cap": 201718071296,
+      "market_cap_b": 201.72
+    },
+    {
+      "symbol": "SAN",
+      "name": "Banco Santander, S.A. Sponsored",
+      "exchange": "NYSE",
+      "market_cap": 201500033024,
+      "market_cap_b": 201.5
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "exchange": "NASDAQ",
+      "market_cap": 193094647808,
+      "market_cap_b": 193.09
+    },
+    {
+      "symbol": "TD",
+      "name": "Toronto Dominion Bank (The)",
+      "exchange": "NYSE",
+      "market_cap": 191226249216,
+      "market_cap_b": 191.23
+    },
+    {
+      "symbol": "VZ",
+      "name": "Verizon Communications Inc.",
+      "exchange": "NYSE",
+      "market_cap": 190496440320,
+      "market_cap_b": 190.5
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 189117169664,
+      "market_cap_b": 189.12
+    },
+    {
+      "symbol": "TTE",
+      "name": "TotalEnergies SE",
+      "exchange": "NYSE",
+      "market_cap": 186244644864,
+      "market_cap_b": 186.24
+    },
+    {
+      "symbol": "DE",
+      "name": "Deere & Company",
+      "exchange": "NYSE",
+      "market_cap": 183938449408,
+      "market_cap_b": 183.94
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 179334725632,
+      "market_cap_b": 179.33
+    },
+    {
+      "symbol": "DIS",
+      "name": "Walt Disney Company (The)",
+      "exchange": "NYSE",
+      "market_cap": 178902024192,
+      "market_cap_b": 178.9
+    },
+    {
+      "symbol": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 176604659712,
+      "market_cap_b": 176.6
+    },
+    {
+      "symbol": "ABT",
+      "name": "Abbott Laboratories",
+      "exchange": "NYSE",
+      "market_cap": 174355496960,
+      "market_cap_b": 174.36
+    },
+    {
+      "symbol": "SCCO",
+      "name": "Southern Copper Corporation",
+      "exchange": "NYSE",
+      "market_cap": 173335314432,
+      "market_cap_b": 173.34
+    },
+    {
+      "symbol": "BLK",
+      "name": "BlackRock, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 173272727552,
+      "market_cap_b": 173.27
+    },
+    {
+      "symbol": "PEP",
+      "name": "Pepsico, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 171637899264,
+      "market_cap_b": 171.64
+    },
+    {
+      "symbol": "SCHW",
+      "name": "Charles Schwab Corporation (The",
+      "exchange": "NYSE",
+      "market_cap": 169405726720,
+      "market_cap_b": 169.41
+    },
+    {
+      "symbol": "ETN",
+      "name": "Eaton Corporation, PLC",
+      "exchange": "NYSE",
+      "market_cap": 167978582016,
+      "market_cap_b": 167.98
+    },
+    {
+      "symbol": "T",
+      "name": "AT&T Inc.",
+      "exchange": "NYSE",
+      "market_cap": 166101827584,
+      "market_cap_b": 166.1
+    },
+    {
+      "symbol": "NVO",
+      "name": "Novo Nordisk A/S",
+      "exchange": "NYSE",
+      "market_cap": 165760876544,
+      "market_cap_b": 165.76
+    },
+    {
+      "symbol": "MCD",
+      "name": "McDonald's Corporation",
+      "exchange": "NYSE",
+      "market_cap": 164908777472,
+      "market_cap_b": 164.91
+    },
+    {
+      "symbol": "UNP",
+      "name": "Union Pacific Corporation",
+      "exchange": "NYSE",
+      "market_cap": 164594565120,
+      "market_cap_b": 164.59
+    },
+    {
+      "symbol": "SMFG",
+      "name": "Sumitomo Mitsui Financial Group",
+      "exchange": "NYSE",
+      "market_cap": 161954103296,
+      "market_cap_b": 161.95
+    },
+    {
+      "symbol": "WELL",
+      "name": "Welltower Inc.",
+      "exchange": "NYSE",
+      "market_cap": 161523433472,
+      "market_cap_b": 161.52
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 159229296640,
+      "market_cap_b": 159.23
+    },
+    {
+      "symbol": "NEE",
+      "name": "NextEra Energy, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 159089983488,
+      "market_cap_b": 159.09
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 156228059136,
+      "market_cap_b": 156.23
+    },
+    {
+      "symbol": "PBR",
+      "name": "Petroleo Brasileiro S.A. Petrob",
+      "exchange": "NYSE",
+      "market_cap": 155566997504,
+      "market_cap_b": 155.57
+    },
+    {
+      "symbol": "RIO",
+      "name": "Rio Tinto Plc",
+      "exchange": "NYSE",
+      "market_cap": 155564163072,
+      "market_cap_b": 155.56
+    },
+    {
+      "symbol": "DHR",
+      "name": "Danaher Corporation",
+      "exchange": "NYSE",
+      "market_cap": 155507556352,
+      "market_cap_b": 155.51
+    },
+    {
+      "symbol": "COP",
+      "name": "ConocoPhillips",
+      "exchange": "NYSE",
+      "market_cap": 154251722752,
+      "market_cap_b": 154.25
+    },
+    {
+      "symbol": "BA",
+      "name": "Boeing Company (The)",
+      "exchange": "NYSE",
+      "market_cap": 152208818176,
+      "market_cap_b": 152.21
+    },
+    {
+      "symbol": "IBKR",
+      "name": "Interactive Brokers Group, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 151724785664,
+      "market_cap_b": 151.72
+    },
+    {
+      "symbol": "PBR-A",
+      "name": "Petroleo Brasileiro S.A. Petrob",
+      "exchange": "NYSE",
+      "market_cap": 151444897792,
+      "market_cap_b": 151.44
+    },
+    {
+      "symbol": "TJX",
+      "name": "TJX Companies, Inc. (The)",
+      "exchange": "NYSE",
+      "market_cap": 148483325952,
+      "market_cap_b": 148.48
+    },
+    {
+      "symbol": "BBVA",
+      "name": "Banco Bilbao Vizcaya Argentaria",
+      "exchange": "NYSE",
+      "market_cap": 148169539584,
+      "market_cap_b": 148.17
+    },
+    {
+      "symbol": "UBS",
+      "name": "UBS Group AG Registered",
+      "exchange": "NYSE",
+      "market_cap": 147514736640,
+      "market_cap_b": 147.51
+    },
+    {
+      "symbol": "BUD",
+      "name": "Anheuser-Busch Inbev SA Sponsor",
+      "exchange": "NYSE",
+      "market_cap": 147330220032,
+      "market_cap_b": 147.33
+    },
+    {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 143600467968,
+      "market_cap_b": 143.6
+    },
+    {
+      "symbol": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 141917077504,
+      "market_cap_b": 141.92
+    },
+    {
+      "symbol": "NOW",
+      "name": "ServiceNow, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 140687949824,
+      "market_cap_b": 140.69
+    },
+    {
+      "symbol": "SONY",
+      "name": "Sony Group Corporation",
+      "exchange": "NYSE",
+      "market_cap": 137599139840,
+      "market_cap_b": 137.6
+    },
+    {
+      "symbol": "GLW",
+      "name": "Corning Incorporated",
+      "exchange": "NYSE",
+      "market_cap": 137000476672,
+      "market_cap_b": 137.0
+    },
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 135098703872,
+      "market_cap_b": 135.1
+    },
+    {
+      "symbol": "MFG",
+      "name": "Mizuho Financial Group, Inc. Sp",
+      "exchange": "NYSE",
+      "market_cap": 133496520704,
+      "market_cap_b": 133.5
+    },
+    {
+      "symbol": "BX",
+      "name": "Blackstone Inc.",
+      "exchange": "NYSE",
+      "market_cap": 133455003648,
+      "market_cap_b": 133.46
+    },
+    {
+      "symbol": "UL",
+      "name": "Unilever PLC",
+      "exchange": "NYSE",
+      "market_cap": 129169268736,
+      "market_cap_b": 129.17
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 128007094272,
+      "market_cap_b": 128.01
+    },
+    {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals Incorpor",
+      "exchange": "NASDAQ",
+      "market_cap": 127536553984,
+      "market_cap_b": 127.54
+    },
+    {
+      "symbol": "CB",
+      "name": "Chubb Limited",
+      "exchange": "NYSE",
+      "market_cap": 127502999552,
+      "market_cap_b": 127.5
+    },
+    {
+      "symbol": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "exchange": "NYSE",
+      "market_cap": 126545772544,
+      "market_cap_b": 126.55
+    },
+    {
+      "symbol": "PLD",
+      "name": "Prologis, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 124505464832,
+      "market_cap_b": 124.51
+    },
+    {
+      "symbol": "PGR",
+      "name": "Progressive Corporation (The)",
+      "exchange": "NYSE",
+      "market_cap": 123404648448,
+      "market_cap_b": 123.4
+    },
+    {
+      "symbol": "PH",
+      "name": "Parker-Hannifin Corporation",
+      "exchange": "NYSE",
+      "market_cap": 123045363712,
+      "market_cap_b": 123.05
+    },
+    {
+      "symbol": "BKNG",
+      "name": "Booking Holdings Inc. Common St",
+      "exchange": "NASDAQ",
+      "market_cap": 122686504960,
+      "market_cap_b": 122.69
+    },
+    {
+      "symbol": "NEM",
+      "name": "Newmont Corporation",
+      "exchange": "NYSE",
+      "market_cap": 122038640640,
+      "market_cap_b": 122.04
+    },
+    {
+      "symbol": "VLO",
+      "name": "Valero Energy Corporation",
+      "exchange": "NYSE",
+      "market_cap": 120736612352,
+      "market_cap_b": 120.74
+    },
+    {
+      "symbol": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "exchange": "NYSE",
+      "market_cap": 120132050944,
+      "market_cap_b": 120.13
+    },
+    {
+      "symbol": "COF",
+      "name": "Capital One Financial Corporati",
+      "exchange": "NYSE",
+      "market_cap": 119718395904,
+      "market_cap_b": 119.72
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake Inc.",
+      "exchange": "NYSE",
+      "market_cap": 119595671552,
+      "market_cap_b": 119.6
+    },
+    {
+      "symbol": "ACN",
+      "name": "Accenture plc",
+      "exchange": "NYSE",
+      "market_cap": 119359307776,
+      "market_cap_b": 119.36
+    },
+    {
+      "symbol": "LMT",
+      "name": "Lockheed Martin Corporation",
+      "exchange": "NYSE",
+      "market_cap": 116925521920,
+      "market_cap_b": 116.93
+    },
+    {
+      "symbol": "SPGI",
+      "name": "S&P Global Inc.",
+      "exchange": "NYSE",
+      "market_cap": 115243220992,
+      "market_cap_b": 115.24
+    },
+    {
+      "symbol": "BP",
+      "name": "BP p.l.c.",
+      "exchange": "NYSE",
+      "market_cap": 114922889216,
+      "market_cap_b": 114.92
+    },
+    {
+      "symbol": "BMO",
+      "name": "Bank Of Montreal",
+      "exchange": "NYSE",
+      "market_cap": 114307915776,
+      "market_cap_b": 114.31
+    },
+    {
+      "symbol": "BTI",
+      "name": "British American Tobacco  Indus",
+      "exchange": "NYSE",
+      "market_cap": 113784356864,
+      "market_cap_b": 113.78
+    },
+    {
+      "symbol": "HDB",
+      "name": "HDFC Bank Limited",
+      "exchange": "NYSE",
+      "market_cap": 113634181120,
+      "market_cap_b": 113.63
+    },
+    {
+      "symbol": "MO",
+      "name": "Altria Group, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 113342210048,
+      "market_cap_b": 113.34
+    },
+    {
+      "symbol": "MDT",
+      "name": "Medtronic plc.",
+      "exchange": "NYSE",
+      "market_cap": 112525762560,
+      "market_cap_b": 112.53
+    },
+    {
+      "symbol": "CVS",
+      "name": "CVS Health Corporation",
+      "exchange": "NYSE",
+      "market_cap": 111283216384,
+      "market_cap_b": 111.28
+    },
+    {
+      "symbol": "PDD",
+      "name": "PDD Holdings Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 110882586624,
+      "market_cap_b": 110.88
+    },
+    {
+      "symbol": "BNS",
+      "name": "Bank Nova Scotia Halifax Pfd 3",
+      "exchange": "NYSE",
+      "market_cap": 109853294592,
+      "market_cap_b": 109.85
+    },
+    {
+      "symbol": "SYK",
+      "name": "Stryker Corporation",
+      "exchange": "NYSE",
+      "market_cap": 109402710016,
+      "market_cap_b": 109.4
+    },
+    {
+      "symbol": "ITUB",
+      "name": "Itau Unibanco Banco Holding SA",
+      "exchange": "NYSE",
+      "market_cap": 109336969216,
+      "market_cap_b": 109.34
+    },
+    {
+      "symbol": "SBUX",
+      "name": "Starbucks Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 107650203648,
+      "market_cap_b": 107.65
+    },
+    {
+      "symbol": "PSX",
+      "name": "Phillips 66",
+      "exchange": "NYSE",
+      "market_cap": 107623923712,
+      "market_cap_b": 107.62
+    },
+    {
+      "symbol": "MCK",
+      "name": "McKesson Corporation",
+      "exchange": "NYSE",
+      "market_cap": 106732650496,
+      "market_cap_b": 106.73
+    },
+    {
+      "symbol": "WFC-PC",
+      "name": "Wells Fargo & Company Depositar",
+      "exchange": "NYSE",
+      "market_cap": 105302327296,
+      "market_cap_b": 105.3
+    },
+    {
+      "symbol": "ASX",
+      "name": "ASE Technology Holding Co., Ltd",
+      "exchange": "NYSE",
+      "market_cap": 104509710336,
+      "market_cap_b": 104.51
+    },
+    {
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 104254873600,
+      "market_cap_b": 104.25
+    },
+    {
+      "symbol": "TT",
+      "name": "Trane Technologies plc",
+      "exchange": "NYSE",
+      "market_cap": 103578116096,
+      "market_cap_b": 103.58
+    },
+    {
+      "symbol": "ADP",
+      "name": "Automatic Data Processing, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 103128432640,
+      "market_cap_b": 103.13
+    },
+    {
+      "symbol": "PWR",
+      "name": "Quanta Services, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 102747676672,
+      "market_cap_b": 102.75
+    },
+    {
+      "symbol": "ENB",
+      "name": "Enbridge Inc",
+      "exchange": "NYSE",
+      "market_cap": 102615957504,
+      "market_cap_b": 102.62
+    },
+    {
+      "symbol": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 102594281472,
+      "market_cap_b": 102.59
+    },
+    {
+      "symbol": "EQIX",
+      "name": "Equinix, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 100984553472,
+      "market_cap_b": 100.98
+    },
+    {
+      "symbol": "LOW",
+      "name": "Lowe's Companies, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 100709195776,
+      "market_cap_b": 100.71
+    },
+    {
+      "symbol": "EQNR",
+      "name": "Equinor ASA",
+      "exchange": "NYSE",
+      "market_cap": 100362944512,
+      "market_cap_b": 100.36
+    },
+    {
+      "symbol": "CM",
+      "name": "Canadian Imperial Bank of Comme",
+      "exchange": "NYSE",
+      "market_cap": 100163436544,
+      "market_cap_b": 100.16
+    },
+    {
+      "symbol": "IBN",
+      "name": "ICICI Bank Limited",
+      "exchange": "NYSE",
+      "market_cap": 99600441344,
+      "market_cap_b": 99.6
+    },
+    {
+      "symbol": "CNQ",
+      "name": "Canadian Natural Resources Limi",
+      "exchange": "NYSE",
+      "market_cap": 99591069696,
+      "market_cap_b": 99.59
+    },
+    {
+      "symbol": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "exchange": "NYSE",
+      "market_cap": 99324772352,
+      "market_cap_b": 99.32
+    },
+    {
+      "symbol": "DDOG",
+      "name": "Datadog, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 99253723136,
+      "market_cap_b": 99.25
+    },
+    {
+      "symbol": "ING",
+      "name": "ING Group, N.V.",
+      "exchange": "NYSE",
+      "market_cap": 98968412160,
+      "market_cap_b": 98.97
+    },
+    {
+      "symbol": "ABNB",
+      "name": "Airbnb, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 98242764800,
+      "market_cap_b": 98.24
+    },
+    {
+      "symbol": "LITE",
+      "name": "Lumentum Holdings Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 97922801664,
+      "market_cap_b": 97.92
+    },
+    {
+      "symbol": "VRT",
+      "name": "Vertiv Holdings, LLC",
+      "exchange": "NYSE",
+      "market_cap": 97640693760,
+      "market_cap_b": 97.64
+    },
+    {
+      "symbol": "BNY",
+      "name": "The Bank of New York Mellon Cor",
+      "exchange": "NYSE",
+      "market_cap": 97534967808,
+      "market_cap_b": 97.53
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 97495441408,
+      "market_cap_b": 97.5
+    },
+    {
+      "symbol": "CME",
+      "name": "CME Group Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 97097187328,
+      "market_cap_b": 97.1
+    },
+    {
+      "symbol": "HCA",
+      "name": "HCA Healthcare, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 96482574336,
+      "market_cap_b": 96.48
+    },
+    {
+      "symbol": "SO",
+      "name": "Southern Company (The)",
+      "exchange": "NYSE",
+      "market_cap": 96388915200,
+      "market_cap_b": 96.39
+    },
+    {
+      "symbol": "JCI",
+      "name": "Johnson Controls International ",
+      "exchange": "NYSE",
+      "market_cap": 95010545664,
+      "market_cap_b": 95.01
+    },
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy Corporatio",
+      "exchange": "NASDAQ",
+      "market_cap": 94819745792,
+      "market_cap_b": 94.82
+    },
+    {
+      "symbol": "SNY",
+      "name": "Sanofi",
+      "exchange": "NASDAQ",
+      "market_cap": 94671388672,
+      "market_cap_b": 94.67
+    },
+    {
+      "symbol": "APP",
+      "name": "Applovin Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 94361411584,
+      "market_cap_b": 94.36
+    },
+    {
+      "symbol": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 94326972416,
+      "market_cap_b": 94.33
+    },
+    {
+      "symbol": "SNPS",
+      "name": "Synopsys, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 93608747008,
+      "market_cap_b": 93.61
+    },
+    {
+      "symbol": "GSK",
+      "name": "GSK plc",
+      "exchange": "NYSE",
+      "market_cap": 93263634432,
+      "market_cap_b": 93.26
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 92935127040,
+      "market_cap_b": 92.94
+    },
+    {
+      "symbol": "AEM",
+      "name": "Agnico Eagle Mines Limited",
+      "exchange": "NYSE",
+      "market_cap": 92831875072,
+      "market_cap_b": 92.83
+    },
+    {
+      "symbol": "MAR",
+      "name": "Marriott International",
+      "exchange": "NASDAQ",
+      "market_cap": 92804120576,
+      "market_cap_b": 92.8
+    },
+    {
+      "symbol": "HWM",
+      "name": "Howmet Aerospace Inc.",
+      "exchange": "NYSE",
+      "market_cap": 91552841728,
+      "market_cap_b": 91.55
+    },
+    {
+      "symbol": "EMR",
+      "name": "Emerson Electric Company",
+      "exchange": "NYSE",
+      "market_cap": 90921025536,
+      "market_cap_b": 90.92
+    },
+    {
+      "symbol": "HPE",
+      "name": "Hewlett Packard Enterprise Comp",
+      "exchange": "NYSE",
+      "market_cap": 90745495552,
+      "market_cap_b": 90.75
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics Corporation",
+      "exchange": "NYSE",
+      "market_cap": 89749225472,
+      "market_cap_b": 89.75
+    },
+    {
+      "symbol": "USB",
+      "name": "U.S. Bancorp",
+      "exchange": "NYSE",
+      "market_cap": 89229606912,
+      "market_cap_b": 89.23
+    },
+    {
+      "symbol": "DUK",
+      "name": "Duke Energy Corporation (Holdin",
+      "exchange": "NYSE",
+      "market_cap": 88761294848,
+      "market_cap_b": 88.76
+    },
+    {
+      "symbol": "PNC",
+      "name": "PNC Financial Services Group, I",
+      "exchange": "NYSE",
+      "market_cap": 87879311360,
+      "market_cap_b": 87.88
+    },
+    {
+      "symbol": "CSX",
+      "name": "CSX Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 87862886400,
+      "market_cap_b": 87.86
+    },
+    {
+      "symbol": "WMB",
+      "name": "Williams Companies, Inc. (The)",
+      "exchange": "NYSE",
+      "market_cap": 86612484096,
+      "market_cap_b": 86.61
+    },
+    {
+      "symbol": "ELV",
+      "name": "Elevance Health, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 85557108736,
+      "market_cap_b": 85.56
+    },
+    {
+      "symbol": "ICE",
+      "name": "Intercontinental Exchange Inc.",
+      "exchange": "NYSE",
+      "market_cap": 85416165376,
+      "market_cap_b": 85.42
+    },
+    {
+      "symbol": "MNST",
+      "name": "Monster Beverage Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 85238341632,
+      "market_cap_b": 85.24
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy Corporation",
+      "exchange": "NYSE",
+      "market_cap": 84426268672,
+      "market_cap_b": 84.43
+    },
+    {
+      "symbol": "MMM",
+      "name": "3M Company",
+      "exchange": "NYSE",
+      "market_cap": 84160741376,
+      "market_cap_b": 84.16
+    },
+    {
+      "symbol": "DASH",
+      "name": "DoorDash, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 83093553152,
+      "market_cap_b": 83.09
+    },
+    {
+      "symbol": "KKR",
+      "name": "KKR & Co. Inc.",
+      "exchange": "NYSE",
+      "market_cap": 83086204928,
+      "market_cap_b": 83.09
+    },
+    {
+      "symbol": "WM",
+      "name": "Waste Management, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 82605146112,
+      "market_cap_b": 82.61
+    },
+    {
+      "symbol": "BN",
+      "name": "Brookfield Corporation",
+      "exchange": "NYSE",
+      "market_cap": 82217508864,
+      "market_cap_b": 82.22
+    },
+    {
+      "symbol": "MRSH",
+      "name": "Marsh",
+      "exchange": "NYSE",
+      "market_cap": 81331109888,
+      "market_cap_b": 81.33
+    },
+    {
+      "symbol": "MRNA",
+      "name": "Moderna, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 81128734720,
+      "market_cap_b": 81.13
+    },
+    {
+      "symbol": "SU",
+      "name": "Suncor Energy  Inc.",
+      "exchange": "NYSE",
+      "market_cap": 80435421184,
+      "market_cap_b": 80.44
+    },
+    {
+      "symbol": "EPD",
+      "name": "Enterprise Products Partners L.",
+      "exchange": "NYSE",
+      "market_cap": 79468756992,
+      "market_cap_b": 79.47
+    },
+    {
+      "symbol": "UPS",
+      "name": "United Parcel Service, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 79241797632,
+      "market_cap_b": 79.24
+    },
+    {
+      "symbol": "BCS",
+      "name": "Barclays PLC",
+      "exchange": "NYSE",
+      "market_cap": 78744961024,
+      "market_cap_b": 78.74
+    },
+    {
+      "symbol": "LYG",
+      "name": "Lloyds Banking Group Plc",
+      "exchange": "NYSE",
+      "market_cap": 78397186048,
+      "market_cap_b": 78.4
+    },
+    {
+      "symbol": "E",
+      "name": "ENI S.p.A.",
+      "exchange": "NYSE",
+      "market_cap": 78354153472,
+      "market_cap_b": 78.35
+    },
+    {
+      "symbol": "CTAS",
+      "name": "Cintas Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 78065614848,
+      "market_cap_b": 78.07
+    },
+    {
+      "symbol": "ECL",
+      "name": "Ecolab Inc.",
+      "exchange": "NYSE",
+      "market_cap": 77670645760,
+      "market_cap_b": 77.67
+    },
+    {
+      "symbol": "MCO",
+      "name": "Moody's Corporation",
+      "exchange": "NYSE",
+      "market_cap": 77611057152,
+      "market_cap_b": 77.61
+    },
+    {
+      "symbol": "WBD",
+      "name": "Warner Bros. Discovery, Inc. - ",
+      "exchange": "NASDAQ",
+      "market_cap": 77595885568,
+      "market_cap_b": 77.6
+    },
+    {
+      "symbol": "SHW",
+      "name": "Sherwin-Williams Company (The)",
+      "exchange": "NYSE",
+      "market_cap": 77308755968,
+      "market_cap_b": 77.31
+    },
+    {
+      "symbol": "EOG",
+      "name": "EOG Resources, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 76741124096,
+      "market_cap_b": 76.74
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "Comcast Corporation",
+      "exchange": "NASDAQ",
+      "market_cap": 76544090112,
+      "market_cap_b": 76.54
+    },
+    {
+      "symbol": "SPG",
+      "name": "Simon Property Group, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 76456165376,
+      "market_cap_b": 76.46
+    },
+    {
+      "symbol": "NTES",
+      "name": "NetEase, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 76442648576,
+      "market_cap_b": 76.44
+    },
+    {
+      "symbol": "NGG",
+      "name": "National Grid Transco, PLC Nati",
+      "exchange": "NYSE",
+      "market_cap": 76429123584,
+      "market_cap_b": 76.43
+    },
+    {
+      "symbol": "INTU",
+      "name": "Intuit Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 76076744704,
+      "market_cap_b": 76.08
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower Corporation (REI",
+      "exchange": "NYSE",
+      "market_cap": 75606679552,
+      "market_cap_b": 75.61
+    },
+    {
+      "symbol": "CP",
+      "name": "Canadian Pacific Kansas City Li",
+      "exchange": "NYSE",
+      "market_cap": 75424997376,
+      "market_cap_b": 75.42
+    },
+    {
+      "symbol": "MSI",
+      "name": "Motorola Solutions, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 75360903168,
+      "market_cap_b": 75.36
+    },
+    {
+      "symbol": "ITW",
+      "name": "Illinois Tool Works Inc.",
+      "exchange": "NYSE",
+      "market_cap": 75241316352,
+      "market_cap_b": 75.24
+    },
+    {
+      "symbol": "TRV",
+      "name": "The Travelers Companies, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 75233009664,
+      "market_cap_b": 75.23
+    },
+    {
+      "symbol": "MDLZ",
+      "name": "Mondelez International, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 75080679424,
+      "market_cap_b": 75.08
+    },
+    {
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 74793713664,
+      "market_cap_b": 74.79
+    },
+    {
+      "symbol": "SLB",
+      "name": "SLB Limited",
+      "exchange": "NYSE",
+      "market_cap": 74622722048,
+      "market_cap_b": 74.62
+    },
+    {
+      "symbol": "RCL",
+      "name": "Royal Caribbean Cruises Ltd.",
+      "exchange": "NYSE",
+      "market_cap": 73557344256,
+      "market_cap_b": 73.56
+    },
+    {
+      "symbol": "NU",
+      "name": "Nu Holdings Ltd.",
+      "exchange": "NYSE",
+      "market_cap": 73329860608,
+      "market_cap_b": 73.33
+    },
+    {
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 72726233088,
+      "market_cap_b": 72.73
+    },
+    {
+      "symbol": "ROST",
+      "name": "Ross Stores, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 72314601472,
+      "market_cap_b": 72.31
+    },
+    {
+      "symbol": "CMI",
+      "name": "Cummins Inc.",
+      "exchange": "NYSE",
+      "market_cap": 72219336704,
+      "market_cap_b": 72.22
+    },
+    {
+      "symbol": "CNI",
+      "name": "Canadian National Railway Compa",
+      "exchange": "NYSE",
+      "market_cap": 72081211392,
+      "market_cap_b": 72.08
+    },
+    {
+      "symbol": "CI",
+      "name": "The Cigna Group",
+      "exchange": "NYSE",
+      "market_cap": 71685799936,
+      "market_cap_b": 71.69
+    },
+    {
+      "symbol": "BAM",
+      "name": "Brookfield Asset Management Inc",
+      "exchange": "NYSE",
+      "market_cap": 71445061632,
+      "market_cap_b": 71.45
+    },
+    {
+      "symbol": "ET",
+      "name": "Energy Transfer LP",
+      "exchange": "NYSE",
+      "market_cap": 71345168384,
+      "market_cap_b": 71.35
+    },
+    {
+      "symbol": "HLT",
+      "name": "Hilton Worldwide Holdings Inc.",
+      "exchange": "NYSE",
+      "market_cap": 71147520000,
+      "market_cap_b": 71.15
+    },
+    {
+      "symbol": "MFC",
+      "name": "Manulife Financial Corporation",
+      "exchange": "NYSE",
+      "market_cap": 71143677952,
+      "market_cap_b": 71.14
+    },
+    {
+      "symbol": "NSC",
+      "name": "Norfolk Southern Corporation",
+      "exchange": "NYSE",
+      "market_cap": 71027908608,
+      "market_cap_b": 71.03
+    },
+    {
+      "symbol": "CVNA",
+      "name": "Carvana Co.",
+      "exchange": "NYSE",
+      "market_cap": 70631309312,
+      "market_cap_b": 70.63
+    },
+    {
+      "symbol": "GM",
+      "name": "General Motors Company",
+      "exchange": "NYSE",
+      "market_cap": 70397935616,
+      "market_cap_b": 70.4
+    },
+    {
+      "symbol": "KMI",
+      "name": "Kinder Morgan, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 69881782272,
+      "market_cap_b": 69.88
+    },
+    {
+      "symbol": "TGT",
+      "name": "Target Corporation",
+      "exchange": "NYSE",
+      "market_cap": 69502050304,
+      "market_cap_b": 69.5
+    },
+    {
+      "symbol": "TER",
+      "name": "Teradyne, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 69498150912,
+      "market_cap_b": 69.5
+    },
+    {
+      "symbol": "NWG",
+      "name": "NatWest Group plc",
+      "exchange": "NYSE",
+      "market_cap": 69326520320,
+      "market_cap_b": 69.33
+    },
+    {
+      "symbol": "CL",
+      "name": "Colgate-Palmolive Company",
+      "exchange": "NYSE",
+      "market_cap": 68708327424,
+      "market_cap_b": 68.71
+    },
+    {
+      "symbol": "FDX",
+      "name": "FedEx Corporation",
+      "exchange": "NYSE",
+      "market_cap": 68428521472,
+      "market_cap_b": 68.43
+    },
+    {
+      "symbol": "APO",
+      "name": "Apollo Global Management, Inc. ",
+      "exchange": "NYSE",
+      "market_cap": 68119154688,
+      "market_cap_b": 68.12
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty Trust, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 67930370048,
+      "market_cap_b": 67.93
+    },
+    {
+      "symbol": "ORLY",
+      "name": "O'Reilly Automotive, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 67871809536,
+      "market_cap_b": 67.87
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell International Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 67869532160,
+      "market_cap_b": 67.87
+    },
+    {
+      "symbol": "NOC",
+      "name": "Northrop Grumman Corporation",
+      "exchange": "NYSE",
+      "market_cap": 67637624832,
+      "market_cap_b": 67.64
+    },
+    {
+      "symbol": "RACE",
+      "name": "Ferrari N.V.",
+      "exchange": "NYSE",
+      "market_cap": 67276541952,
+      "market_cap_b": 67.28
+    },
+    {
+      "symbol": "URI",
+      "name": "United Rentals, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 66865860608,
+      "market_cap_b": 66.87
+    },
+    {
+      "symbol": "AMX",
+      "name": "America Movil, S.A.B. de C.V.",
+      "exchange": "NYSE",
+      "market_cap": 66205241344,
+      "market_cap_b": 66.21
+    },
+    {
+      "symbol": "B",
+      "name": "Barrick Mining Corporation",
+      "exchange": "NYSE",
+      "market_cap": 65835376640,
+      "market_cap_b": 65.84
+    },
+    {
+      "symbol": "DB",
+      "name": "Deutsche Bank AG",
+      "exchange": "NYSE",
+      "market_cap": 65708634112,
+      "market_cap_b": 65.71
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "exchange": "NASDAQ",
+      "market_cap": 65566593024,
+      "market_cap_b": 65.57
+    },
+    {
+      "symbol": "KEYS",
+      "name": "Keysight Technologies Inc.",
+      "exchange": "NYSE",
+      "market_cap": 65402929152,
+      "market_cap_b": 65.4
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp.",
+      "exchange": "NYSE",
+      "market_cap": 65337470976,
+      "market_cap_b": 65.34
+    },
+    {
+      "symbol": "AEP",
+      "name": "American Electric Power Company",
+      "exchange": "NASDAQ",
+      "market_cap": 65180700672,
+      "market_cap_b": 65.18
+    },
+    {
+      "symbol": "RSG",
+      "name": "Republic Services, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 65171312640,
+      "market_cap_b": 65.17
+    },
+    {
+      "symbol": "TEL",
+      "name": "TE Connectivity plc",
+      "exchange": "NYSE",
+      "market_cap": 63476707328,
+      "market_cap_b": 63.48
+    },
+    {
+      "symbol": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 62860591104,
+      "market_cap_b": 62.86
+    },
+    {
+      "symbol": "APD",
+      "name": "Air Products and Chemicals, Inc",
+      "exchange": "NYSE",
+      "market_cap": 62229475328,
+      "market_cap_b": 62.23
+    },
+    {
+      "symbol": "TRP",
+      "name": "TC Energy Corporation",
+      "exchange": "NYSE",
+      "market_cap": 61964296192,
+      "market_cap_b": 61.96
+    },
+    {
+      "symbol": "WPM",
+      "name": "Wheaton Precious Metals Corp",
+      "exchange": "NYSE",
+      "market_cap": 61888380928,
+      "market_cap_b": 61.89
+    },
+    {
+      "symbol": "TRGP",
+      "name": "Targa Resources, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 61627473920,
+      "market_cap_b": 61.63
+    },
+    {
+      "symbol": "MET",
+      "name": "MetLife, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 61565001728,
+      "market_cap_b": 61.57
+    },
+    {
+      "symbol": "BSX",
+      "name": "Boston Scientific Corporation",
+      "exchange": "NYSE",
+      "market_cap": 61447335936,
+      "market_cap_b": 61.45
+    },
+    {
+      "symbol": "IMO",
+      "name": "Imperial Oil Limited",
+      "exchange": "NYSE American",
+      "market_cap": 61413863424,
+      "market_cap_b": 61.41
+    },
+    {
+      "symbol": "NTRA",
+      "name": "Natera, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 61353529344,
+      "market_cap_b": 61.35
+    },
+    {
+      "symbol": "TDG",
+      "name": "Transdigm Group Incorporated",
+      "exchange": "NYSE",
+      "market_cap": 61116391424,
+      "market_cap_b": 61.12
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors N.V.",
+      "exchange": "NASDAQ",
+      "market_cap": 61016166400,
+      "market_cap_b": 61.02
+    },
+    {
+      "symbol": "GWW",
+      "name": "W.W. Grainger, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 60755730432,
+      "market_cap_b": 60.76
+    },
+    {
+      "symbol": "FIX",
+      "name": "Comfort Systems USA, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 60290347008,
+      "market_cap_b": 60.29
+    },
+    {
+      "symbol": "VALE",
+      "name": "VALE S.A.",
+      "exchange": "NYSE",
+      "market_cap": 60219039744,
+      "market_cap_b": 60.22
+    },
+    {
+      "symbol": "COR",
+      "name": "Cencora, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 60097200128,
+      "market_cap_b": 60.1
+    },
+    {
+      "symbol": "UMC",
+      "name": "United Microelectronics Corpora",
+      "exchange": "NYSE",
+      "market_cap": 59989172224,
+      "market_cap_b": 59.99
+    },
+    {
+      "symbol": "SE",
+      "name": "Sea Limited",
+      "exchange": "NYSE",
+      "market_cap": 59319128064,
+      "market_cap_b": 59.32
+    },
+    {
+      "symbol": "NBIS",
+      "name": "Nebius Group N.V.",
+      "exchange": "NASDAQ",
+      "market_cap": 59049103360,
+      "market_cap_b": 59.05
+    },
+    {
+      "symbol": "RELX",
+      "name": "RELX PLC PLC",
+      "exchange": "NYSE",
+      "market_cap": 58786824192,
+      "market_cap_b": 58.79
+    },
+    {
+      "symbol": "OXY",
+      "name": "Occidental Petroleum Corporatio",
+      "exchange": "NYSE",
+      "market_cap": 58288857088,
+      "market_cap_b": 58.29
+    },
+    {
+      "symbol": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "exchange": "NYSE",
+      "market_cap": 58250928128,
+      "market_cap_b": 58.25
+    },
+    {
+      "symbol": "MPLX",
+      "name": "MPLX LP",
+      "exchange": "NYSE",
+      "market_cap": 58215272448,
+      "market_cap_b": 58.22
+    },
+    {
+      "symbol": "FAST",
+      "name": "Fastenal Company",
+      "exchange": "NASDAQ",
+      "market_cap": 58166652928,
+      "market_cap_b": 58.17
+    },
+    {
+      "symbol": "CVE",
+      "name": "Cenovus Energy Inc",
+      "exchange": "NYSE",
+      "market_cap": 58038386688,
+      "market_cap_b": 58.04
+    },
+    {
+      "symbol": "AME",
+      "name": "AMETEK, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 57740820480,
+      "market_cap_b": 57.74
+    },
+    {
+      "symbol": "AON",
+      "name": "Aon plc",
+      "exchange": "NYSE",
+      "market_cap": 57708724224,
+      "market_cap_b": 57.71
+    },
+    {
+      "symbol": "PCAR",
+      "name": "PACCAR Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 57563271168,
+      "market_cap_b": 57.56
+    },
+    {
+      "symbol": "ARGX",
+      "name": "argenx SE",
+      "exchange": "NASDAQ",
+      "market_cap": 57110052864,
+      "market_cap_b": 57.11
+    },
+    {
+      "symbol": "NOK",
+      "name": "Nokia Corporation Sponsored",
+      "exchange": "NYSE",
+      "market_cap": 57106173952,
+      "market_cap_b": 57.11
+    },
+    {
+      "symbol": "NUE",
+      "name": "Nucor Corporation",
+      "exchange": "NYSE",
+      "market_cap": 57038815232,
+      "market_cap_b": 57.04
+    },
+    {
+      "symbol": "BKR",
+      "name": "Baker Hughes Company",
+      "exchange": "NASDAQ",
+      "market_cap": 56959639552,
+      "market_cap_b": 56.96
+    },
+    {
+      "symbol": "TAK",
+      "name": "Takeda Pharmaceutical Company L",
+      "exchange": "NYSE",
+      "market_cap": 56895332352,
+      "market_cap_b": 56.9
+    },
+    {
+      "symbol": "ALL",
+      "name": "Allstate Corporation (The)",
+      "exchange": "NYSE",
+      "market_cap": 56819712000,
+      "market_cap_b": 56.82
+    },
+    {
+      "symbol": "LNG",
+      "name": "Cheniere Energy, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 56782434304,
+      "market_cap_b": 56.78
+    },
+    {
+      "symbol": "TFC",
+      "name": "Truist Financial Corporation",
+      "exchange": "NYSE",
+      "market_cap": 56597946368,
+      "market_cap_b": 56.6
+    },
+    {
+      "symbol": "AFL",
+      "name": "AFLAC Incorporated",
+      "exchange": "NYSE",
+      "market_cap": 56340959232,
+      "market_cap_b": 56.34
+    },
+    {
+      "symbol": "OKE",
+      "name": "ONEOK, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 55841648640,
+      "market_cap_b": 55.84
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena Corporation",
+      "exchange": "NYSE",
+      "market_cap": 55261364224,
+      "market_cap_b": 55.26
+    },
+    {
+      "symbol": "GRMN",
+      "name": "Garmin Ltd.",
+      "exchange": "NYSE",
+      "market_cap": 55064301568,
+      "market_cap_b": 55.06
+    },
+    {
+      "symbol": "CRH",
+      "name": "CRH PLC",
+      "exchange": "NYSE",
+      "market_cap": 54985764864,
+      "market_cap_b": 54.99
+    },
+    {
+      "symbol": "DAL",
+      "name": "Delta Air Lines, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 54635323392,
+      "market_cap_b": 54.64
+    },
+    {
+      "symbol": "CAH",
+      "name": "Cardinal Health, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 53981114368,
+      "market_cap_b": 53.98
+    },
+    {
+      "symbol": "D",
+      "name": "Dominion Energy, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 53668675584,
+      "market_cap_b": 53.67
+    },
+    {
+      "symbol": "DVN",
+      "name": "Devon Energy Corporation",
+      "exchange": "NYSE",
+      "market_cap": 52778000384,
+      "market_cap_b": 52.78
+    },
+    {
+      "symbol": "PSA",
+      "name": "Public Storage",
+      "exchange": "NYSE",
+      "market_cap": 52628815872,
+      "market_cap_b": 52.63
+    },
+    {
+      "symbol": "VYLR",
+      "name": "Vylor Inc.",
+      "exchange": "NYSE",
+      "market_cap": 52177670144,
+      "market_cap_b": 52.18
+    },
+    {
+      "symbol": "FANG",
+      "name": "Diamondback Energy, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 51784155136,
+      "market_cap_b": 51.78
+    },
+    {
+      "symbol": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "exchange": "NASDAQ",
+      "market_cap": 51532124160,
+      "market_cap_b": 51.53
+    },
+    {
+      "symbol": "STM",
+      "name": "STMicroelectronics N.V.",
+      "exchange": "NYSE",
+      "market_cap": 51453849600,
+      "market_cap_b": 51.45
+    },
+    {
+      "symbol": "SRE",
+      "name": "DBA Sempra",
+      "exchange": "NYSE",
+      "market_cap": 51108855808,
+      "market_cap_b": 51.11
+    },
+    {
+      "symbol": "O",
+      "name": "Realty Income Corporation",
+      "exchange": "NYSE",
+      "market_cap": 50878144512,
+      "market_cap_b": 50.88
+    },
+    {
+      "symbol": "ROK",
+      "name": "Rockwell Automation, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 50547134464,
+      "market_cap_b": 50.55
+    },
+    {
+      "symbol": "NKE",
+      "name": "Nike, Inc.",
+      "exchange": "NYSE",
+      "market_cap": 50290921472,
+      "market_cap_b": 50.29
+    },
+    {
+      "symbol": "EW",
+      "name": "Edwards Lifesciences Corporatio",
+      "exchange": "NYSE",
+      "market_cap": 50227036160,
+      "market_cap_b": 50.23
+    },
+    {
+      "symbol": "ABEV",
+      "name": "Ambev S.A.",
+      "exchange": "NYSE",
+      "market_cap": 50103582720,
+      "market_cap_b": 50.1
+    }
+  ]
+}
